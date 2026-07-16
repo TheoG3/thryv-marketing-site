@@ -2,7 +2,9 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import ContactForm from '../components/ContactForm.astro';
 
-const liveTools = [
+type Tool = { href: string; icon: string; name: string; desc: string; isExternal?: boolean };
+
+const liveTools: Tool[] = [
   {
     href: 'https://thryv-map-report.pages.dev',
     icon: '🗺️',
@@ -11,15 +13,15 @@ const liveTools = [
     isExternal: true,
   },
   {
-    href: 'https://thryv-ada-scanner.theodoreg3.workers.dev',
+    href: '/services/ada-compliance/',
     icon: '♿',
     name: 'ADA Accessibility Scanner',
     desc: 'Free scan of your website for ADA compliance issues and fixes',
-    isExternal: true,
+    isExternal: false,
   },
 ];
 
-const tools = [
+const tools: Tool[] = [
   {
     href: '/free-tools/review-revenue-calculator/',
     icon: '💰',

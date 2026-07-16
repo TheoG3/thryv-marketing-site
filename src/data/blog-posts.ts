@@ -42,7 +42,7 @@ export const blogPosts: BlogPost[] = [
     tags: ["med-spa", "miami", "local-seo", "gbp"],
     excerpt: "When someone searches 'botox near me' in Miami, they are ready to book. The local SEO and Google Business Profile playbook to put your med spa in the map pack: ranking factors, review math, and a 30-day checklist.",
     readTime: "9 min read",
-    heroImage: "/blog/hero-botox-near-me-miami.webp",
+    heroImage: "/blog/hero-botox-near-me-map-pack-miami.webp",
     topicHub: MED_SPA_HUB,
   },
   {

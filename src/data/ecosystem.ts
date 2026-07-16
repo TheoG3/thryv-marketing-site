@@ -1987,7 +1987,7 @@ export const verticals: Vertical[] = [
         a: 'Soft washing uses lower-pressure equipment with biocide solutions for surfaces (roofs, painted exteriors, fabric awnings) that high-pressure water would damage. Customers increasingly search for soft washing specifically. Dedicated content explaining the difference and the appropriate use of each is a real conversion driver, plus a meaningful keyword segment most competitors ignore.',
       },
     ],
-    services: ['google-business-profile', 'seo', 'reputation-management', 'website-design', 'social-media-ads'],
+    services: ['google-business-profile', 'seo', 'google-ads', 'reputation-management', 'website-design', 'social-media-ads'],
     serviceConfigs: {
       'google-business-profile': {
         headline: 'Google Business Profile Management for Miami Pressure Washing Companies',
@@ -2013,6 +2013,19 @@ export const verticals: Vertical[] = [
           'Before/after image galleries with proper alt text and image schema (compounds Google Image search)',
           'Citation building in cleaning-specific and home-service directories',
           'Monthly rankings + call-attribution report by service type',
+        ],
+      },
+      'google-ads': {
+        headline: 'Google Ads for Miami Pressure Washing Companies',
+        lead: 'When a homeowner sees mildew streaks and searches "pressure washing near me," the top of the page is decided in seconds. Google Ads puts you in front of that urgent click while your SEO and Map Pack rankings compound underneath.',
+        problem: 'Pressure washing CPCs run $4-$17 across South Florida, and "pressure washing boca raton" alone clears $16.90 a click. At those prices, a broad, unstructured campaign burns budget fast. The operators who win paid search run tightly-segmented, service-specific campaigns (soft wash, paver sealing, roof cleaning) with aggressive negative-keyword hygiene, so every dollar chases a homeowner or property manager ready to book, not a tire-kicker or a DIY searcher.',
+        includes: [
+          'Service-segmented campaigns (house wash, soft wash roof, paver sealing, driveway, commercial) so ad copy matches the exact search',
+          'Geo-targeting by city and neighborhood across Miami-Dade, Broward, and Palm Beach, with per-market bids tuned to local CPC',
+          'Negative-keyword lists that filter out DIY, equipment-rental, and job-seeker searches before they cost you',
+          'Call tracking and form attribution tied to booked-job value, not just clicks',
+          'Landing pages matched to each service with transparent pricing and one-tap-to-call CTAs',
+          'Monthly cost-per-booked-job and search-term report, with budget shifted to the services that actually close',
         ],
       },
       'reputation-management': {
