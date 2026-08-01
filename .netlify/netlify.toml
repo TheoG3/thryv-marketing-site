@@ -6,7 +6,7 @@ redirects = []
 [functions."*"]
 
 [build]
-publish = "/Users/Theodore/Desktop/Thryv/thryv-marketing-site/dist"
+publish = "dist"
 publishOrigin = "ui"
 commandOrigin = "ui"
 command = "npm run build"
