@@ -1,0 +1,464 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ContactForm from '../../components/ContactForm.astro';
+
+// Conversion-first landing page for winning new Google Business Profile
+// management clients. Distinct from /services/google-business-profile/ (the
+// SEO service page): this is a single-minded acquisition page for paid /
+// Maps / social traffic. Every statistic below is sourced from Google's
+// official GBP Best Practices Playbook 2026 and attributed on-page.
+
+const canonical = 'https://thryvmarketingsolutions.com/get-found-on-google/';
+
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://thryvmarketingsolutions.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Get Found on Google", "item": canonical }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Google Business Profile Management",
+    "serviceType": "Google Business Profile optimization and management",
+    "provider": { "@type": "LocalBusiness", "@id": "https://thryvmarketingsolutions.com/#business" },
+    "areaServed": { "@type": "City", "name": "Miami", "containedInPlace": { "@type": "State", "name": "Florida" } },
+    "offers": {
+      "@type": "Offer",
+      "price": "297",
+      "priceCurrency": "USD",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "297",
+        "priceCurrency": "USD",
+        "unitText": "MONTH"
+      },
+      "description": "Monthly Google Business Profile management. Month-to-month, no contracts."
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How much does Google Business Profile management cost?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Management is $297 per month as a standalone service, or included in our Growth ($797/mo) and Pro ($1,497/mo) plans. Every plan is month-to-month with no contract and no setup fee. The Google Business Profile itself is always free from Google — you pay for the ongoing work that keeps it ranking and converting." }
+      },
+      {
+        "@type": "Question",
+        "name": "Is the free audit really free?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. We review your profile against Google's own optimization framework — categories, description, hours, service area, photos, posts, and reviews — and send you a plain-English report of what's holding you back. No charge, no obligation, no pressure to buy." }
+      },
+      {
+        "@type": "Question",
+        "name": "How long until I rank higher in the Google Maps pack?",
+        "acceptedAnswer": { "@type": "Answer", "text": "It depends on your starting point and how competitive your category is in Miami. Profiles that were incomplete or neglected usually improve fastest. We track profile views, calls, and direction requests every month and show you the numbers, so you always see what's moving." }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I need a website to benefit from this?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No. Many local businesses generate steady calls straight from their Google Business Profile before they ever have a strong website. A fast website amplifies the results, but a well-managed profile earns calls on its own." }
+      },
+      {
+        "@type": "Question",
+        "name": "What makes a Google Business Profile rank in the map pack?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Google weighs three things: relevance (how well your profile matches the search), distance (how close you are to the searcher), and prominence (reviews, activity, and consistency). You can't move your address, so we win on relevance and prominence — a complete, keyword-aligned profile plus weekly posts, fresh photos, and steady review responses." }
+      },
+      {
+        "@type": "Question",
+        "name": "Are you Miami-based? Do you speak Spanish?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes on both. We're a Miami agency and we work bilingually — English and Spanish — because roughly a third of this market searches and buys in Spanish. Hablamos Español." }
+      }
+    ]
+  }
+];
+---
+
+<BaseLayout
+  title="Get Found on Google — Free GBP Audit for Miami Businesses | Thryv"
+  description="Show up in the Google Maps pack and turn 'near me' searches into calls. Free Google Business Profile audit for Miami businesses. Management from $297/mo, no contracts."
+  canonical={canonical}
+  ogImage="https://thryvmarketingsolutions.com/og-google-business-profile.jpg"
+  schema={schema}
+>
+
+  <!-- ── HERO ─────────────────────────────────────────────── -->
+  <section class="lp-hero">
+    <div class="container">
+      <div class="lp-hero-grid">
+        <div class="lp-hero-copy">
+          <span class="hero-eyebrow"><span></span>Google Business Profile Management · Miami</span>
+          <h1>When Miami searches <em>"near me,"</em> be the business Google shows first.</h1>
+          <p class="hero-sub">Your Google Business Profile is the first thing a customer sees — before your website, before your ad. We keep it complete, active, and ranking, so more of those searches turn into calls. Start with a free audit.</p>
+          <div class="hero-actions">
+            <a href="#audit" class="btn btn-primary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              Get My Free Profile Audit
+            </a>
+            <a href="#included" class="btn btn-outline">See what's included</a>
+          </div>
+          <div class="hero-pills">
+            <span class="hero-pill"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>No contracts</span>
+            <span class="hero-pill"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>From $297/mo</span>
+            <span class="hero-pill"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Miami-based · Hablamos Español</span>
+          </div>
+        </div>
+
+        <!-- Map-pack mockup: shows the moment we're competing to win -->
+        <div class="lp-hero-visual" aria-hidden="true">
+          <div class="mp-card hero-float">
+            <div class="mp-search">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              <span>botox near me</span>
+            </div>
+            <div class="mp-result mp-win">
+              <div class="mp-rank">1</div>
+              <div class="mp-body">
+                <div class="mp-name">Your Business <span class="mp-tag">You, managed</span></div>
+                <div class="mp-meta"><strong>5.0</strong> ★★★★★ <span>(214)</span> · Open now</div>
+                <div class="mp-actions"><span>Call</span><span>Directions</span><span>Website</span></div>
+              </div>
+            </div>
+            <div class="mp-result">
+              <div class="mp-rank mp-dim">2</div>
+              <div class="mp-body">
+                <div class="mp-name mp-name-dim">A Competitor</div>
+                <div class="mp-meta mp-dim">4.3 ★★★★☆ <span>(88)</span></div>
+              </div>
+            </div>
+            <div class="mp-result">
+              <div class="mp-rank mp-dim">3</div>
+              <div class="mp-body">
+                <div class="mp-name mp-name-dim">Another Competitor</div>
+                <div class="mp-meta mp-dim">4.1 ★★★★☆ <span>(61)</span></div>
+              </div>
+            </div>
+          </div>
+          <p class="mp-caption">The local "3-pack." Two of the three ranking factors are earned, not given — that's where we work.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── STATS BAR (Google-sourced) ───────────────────────── -->
+  <section class="stats-bar">
+    <div class="container">
+      <div class="stats-inner">
+        <div class="stat-item"><div class="stat-num">7&times;</div><div class="stat-desc">more clicks for businesses with a complete profile</div></div>
+        <div class="stat-item"><div class="stat-num">5&times;</div><div class="stat-desc">more views for profiles that are updated regularly</div></div>
+        <div class="stat-item"><div class="stat-num">90%</div><div class="stat-desc">more likely to visit a business with photos</div></div>
+        <div class="stat-item"><div class="stat-num">42%</div><div class="stat-desc">more directions requests when a profile has photos</div></div>
+      </div>
+      <p class="stats-attr">Figures published by <a href="https://www.google.com/business/" target="_blank" rel="noopener">Google</a> in its Business Profile guidance.</p>
+    </div>
+  </section>
+
+  <!-- ── PROBLEM ──────────────────────────────────────────── -->
+  <section class="section lp-problem">
+    <div class="container">
+      <div class="two-col">
+        <div class="reveal">
+          <span class="label">The problem</span>
+          <h2>A quiet profile is a customer walking to your competitor.</h2>
+          <p>Google favors profiles that look active and complete. If yours has the wrong category, thin photos, no posts, or reviews sitting unanswered, Google reads that as neglect — and quietly ranks the business one street over above you.</p>
+          <ul class="check-list">
+            <li>Wrong or missing primary category, so you never show for the searches that matter</li>
+            <li>No weekly posts, so Google treats the profile as inactive</li>
+            <li>Old or missing photos — the single biggest driver of visits and directions</li>
+            <li>Reviews left unanswered, which signals the same thing to Google and to customers</li>
+          </ul>
+        </div>
+        <div class="reveal">
+          <span class="label">What changes</span>
+          <h2>We run it every month — like it's our own storefront.</h2>
+          <p>You don't have time to post weekly, answer questions, refresh photos, and reply to every review. We do. We keep the profile aligned to the exact searches your Miami customers use, then keep it active so Google keeps choosing you.</p>
+          <div class="lp-outcome">
+            <div class="lp-outcome-item"><span class="lp-outcome-n">More calls</span><span>directly from Maps and Search</span></div>
+            <div class="lp-outcome-item"><span class="lp-outcome-n">More directions</span><span>foot traffic that finds you first</span></div>
+            <div class="lp-outcome-item"><span class="lp-outcome-n">More trust</span><span>a profile that looks alive and cared for</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── WHAT WE AUDIT / MANAGE (Google's 13-point framework) ─ -->
+  <section class="section lp-audit" id="included">
+    <div class="container">
+      <div class="section-head center">
+        <span class="label">What's included</span>
+        <h2>Every part of your profile Google actually scores</h2>
+        <p class="lead center">We manage against Google's own Business Profile framework — not guesswork. Here's the checklist we run for you every month.</p>
+      </div>
+      <div class="audit-grid">
+        <div class="audit-card reveal">
+          <div class="audit-ic">🏷️</div>
+          <h3>Categories &amp; services</h3>
+          <p>The right primary category plus specific secondary ones — up to 10 — so you appear for the full range of what you offer, with services described and priced.</p>
+        </div>
+        <div class="audit-card reveal">
+          <div class="audit-ic">📝</div>
+          <h3>Description &amp; attributes</h3>
+          <p>A 750-character description that says what makes you different, plus attributes (women-led, Wi-Fi, wheelchair accessible) that help customers self-select.</p>
+        </div>
+        <div class="audit-card reveal">
+          <div class="audit-ic">🕒</div>
+          <h3>Hours &amp; service area</h3>
+          <p>Regular, holiday, and special hours kept accurate, and a service area defined precisely so you show up across the neighborhoods you actually cover.</p>
+        </div>
+        <div class="audit-card reveal">
+          <div class="audit-ic">📸</div>
+          <h3>Photos &amp; video</h3>
+          <p>Fresh, authentic photos of your work, team, and space uploaded on a schedule — the lever tied to 90% more visits and 42% more directions requests.</p>
+        </div>
+        <div class="audit-card reveal">
+          <div class="audit-ic">📢</div>
+          <h3>Weekly Google Posts</h3>
+          <p>Updates, offers, and events published every week with keywords and a strong visual, so the profile signals activity and gives searchers a reason to pick you.</p>
+        </div>
+        <div class="audit-card reveal">
+          <div class="audit-ic">⭐</div>
+          <h3>Reviews &amp; Q&amp;A</h3>
+          <p>Every review answered and profile questions kept accurate — 65% of consumers are more likely to choose a business that responds to its reviews.</p>
+        </div>
+        <div class="audit-card reveal">
+          <div class="audit-ic">💬</div>
+          <h3>Messaging, chat &amp; booking</h3>
+          <p>Text or WhatsApp chat and click-to-book links set up where they fit, so customers can reach you the way most of them now prefer — by message.</p>
+        </div>
+        <div class="audit-card reveal">
+          <div class="audit-ic">📊</div>
+          <h3>Monthly performance report</h3>
+          <p>A plain report on profile views, calls, and direction requests — what changed from last month, and what we're doing next. No jargon, no vanity metrics.</p>
+        </div>
+      </div>
+      <p class="audit-src">Framework based on <a href="https://support.google.com/business" target="_blank" rel="noopener">Google's official Business Profile best practices</a>. The listing is free; the work that keeps it winning is what we manage.</p>
+    </div>
+  </section>
+
+  <!-- ── HOW IT WORKS ─────────────────────────────────────── -->
+  <section class="section how-section">
+    <div class="container">
+      <div class="section-head center">
+        <span class="label">How it works</span>
+        <h2>Three steps to a profile that earns calls</h2>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card reveal">
+          <div class="step-num">1</div>
+          <h3>Free audit</h3>
+          <p>Send us your business name. We check your profile against Google's framework and send back a clear report of exactly what's holding you back — free.</p>
+        </div>
+        <div class="step-card reveal">
+          <div class="step-num">2</div>
+          <h3>Optimize &amp; align</h3>
+          <p>We fix categories, description, services, photos, and service area, and align the whole profile to the searches your customers actually type.</p>
+        </div>
+        <div class="step-card reveal">
+          <div class="step-num">3</div>
+          <h3>Post, protect &amp; report</h3>
+          <p>Weekly posts, review responses, and spam-edit monitoring keep you active and safe — with a monthly report showing what your money did.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PRICING ──────────────────────────────────────────── -->
+  <section class="section lp-pricing">
+    <div class="container">
+      <div class="pricing-box reveal">
+        <div>
+          <span class="label">Simple pricing</span>
+          <h2>$297<span class="pb-per">/mo</span></h2>
+          <p class="lead">Month-to-month. No contract. No setup fee. Cancel with 30 days' notice — we'd rather earn the next month than trap you into it.</p>
+          <a href="#audit" class="btn btn-primary" style="margin-top:24px;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            Start With a Free Audit
+          </a>
+          <p class="pb-founding">★ Founding-client pricing is open to a limited number of new Miami businesses — ask us for your rate.</p>
+        </div>
+        <div class="pricing-note-list">
+          <div class="pnl-item"><span class="pnl-check">✓</span> Monthly profile optimization</div>
+          <div class="pnl-item"><span class="pnl-check">✓</span> Weekly Google Posts</div>
+          <div class="pnl-item"><span class="pnl-check">✓</span> Fresh photo uploads</div>
+          <div class="pnl-item"><span class="pnl-check">✓</span> Review responses &amp; Q&amp;A</div>
+          <div class="pnl-item"><span class="pnl-check">✓</span> Spam-edit &amp; suspension monitoring</div>
+          <div class="pnl-item"><span class="pnl-check">✓</span> Monthly performance report</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── TRUST BAR ────────────────────────────────────────── -->
+  <section class="trust-bar">
+    <div class="container">
+      <div class="trust-items">
+        <span class="trust-item">Google Ads Certified</span>
+        <span class="trust-item">Meta Blueprint trained</span>
+        <span class="trust-item">Miami-based, Hablamos Español</span>
+        <span class="trust-item">Month-to-month, no contracts</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FAQ ──────────────────────────────────────────────── -->
+  <section class="section lp-faq">
+    <div class="container">
+      <div class="section-head center"><h2>Straight answers</h2></div>
+      <div class="faq-list">
+        <details class="faq-item reveal"><summary>How much does Google Business Profile management cost?</summary><p>Management is $297/mo as a standalone service, or included in our Growth ($797/mo) and Pro ($1,497/mo) plans. Every plan is month-to-month with no contract and no setup fee. The profile itself is always free from Google — you pay for the ongoing work that keeps it ranking and converting.</p></details>
+        <details class="faq-item reveal"><summary>Is the free audit really free?</summary><p>Yes. We review your profile against Google's own optimization framework — categories, description, hours, service area, photos, posts, and reviews — and send you a plain-English report of what's holding you back. No charge, no obligation, no pressure to buy.</p></details>
+        <details class="faq-item reveal"><summary>How long until I rank higher in the Maps pack?</summary><p>It depends on your starting point and how competitive your category is in Miami. Profiles that were incomplete or neglected usually improve fastest. We track profile views, calls, and direction requests every month and show you the numbers.</p></details>
+        <details class="faq-item reveal"><summary>Do I need a website to benefit?</summary><p>No. Many local businesses generate steady calls straight from their Google Business Profile before they ever have a strong website. A fast <a href="/services/website-design/">website</a> amplifies the results, but a well-managed profile earns calls on its own.</p></details>
+        <details class="faq-item reveal"><summary>What makes a profile rank in the map pack?</summary><p>Google weighs three things: <strong>relevance, distance, and prominence</strong>. You can't move your address, so we win on relevance (a complete, keyword-aligned profile) and prominence (weekly posts, fresh photos, steady review responses).</p></details>
+        <details class="faq-item reveal"><summary>Are you Miami-based? Do you speak Spanish?</summary><p>Yes on both. We're a Miami agency and we work bilingually — English and Spanish — because roughly a third of this market searches and buys in Spanish. Hablamos Español.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FINAL CTA + FORM ─────────────────────────────────── -->
+  <section class="section contact-section" id="audit">
+    <div class="container">
+      <div class="contact-split">
+        <div class="reveal">
+          <span class="label">Free audit</span>
+          <h2 style="color:var(--white);">Find out exactly what's holding your profile back.</h2>
+          <p class="lead" style="color:rgba(255,255,255,.68);margin-bottom:28px;">Tell us your business name and city. We'll audit your Google Business Profile against Google's framework and send you a clear, no-jargon report — free, within 24 hours.</p>
+          <ul class="cta-list">
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg> A prioritized list of what to fix first</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg> Where you rank now vs. your competitors</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg> No contract, no obligation, no hard sell</li>
+          </ul>
+        </div>
+        <ContactForm title="Get My Free GBP Audit" subject="Free GBP Audit Request | Thryv" serviceDefault="gbp" />
+      </div>
+    </div>
+  </section>
+
+</BaseLayout>
+
+<style>
+  /* ── HERO ── */
+  .lp-hero { background: linear-gradient(135deg, var(--blue-deeper) 0%, var(--blue-dark) 60%, #1a3a7a 100%); position: relative; overflow: hidden; padding: 84px 0 72px; }
+  .lp-hero::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse 800px 600px at 72% 45%, rgba(245,166,35,.08) 0%, transparent 70%); pointer-events: none; }
+  .lp-hero-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 56px; align-items: center; position: relative; z-index: 1; }
+  .lp-hero-copy h1 { font-size: clamp(34px, 4.6vw, 54px); font-weight: 800; line-height: 1.08; letter-spacing: -0.02em; color: var(--white); margin-bottom: 22px; }
+  .lp-hero-copy h1 em { font-style: normal; color: var(--orange); }
+  .lp-hero .hero-sub { max-width: 500px; }
+  .lp-hero .hero-actions { margin-bottom: 0; }
+
+  /* Map-pack mockup */
+  .lp-hero-visual { display: flex; flex-direction: column; gap: 14px; }
+  .mp-card { background: var(--white); border-radius: var(--radius-lg); padding: 16px; box-shadow: 0 24px 60px rgba(0,0,0,.35); }
+  .mp-search { display: flex; align-items: center; gap: 10px; background: var(--light); border: 1px solid var(--border); border-radius: 100px; padding: 11px 16px; font-size: 14px; color: var(--gray); margin-bottom: 14px; }
+  .mp-search svg { color: var(--gray-light); flex-shrink: 0; }
+  .mp-result { display: flex; align-items: flex-start; gap: 12px; padding: 12px 8px; border-top: 1px solid var(--border); }
+  .mp-result:first-of-type { border-top: none; }
+  .mp-win { background: var(--blue-light); border-radius: 12px; border-top: none; padding: 14px 12px; box-shadow: inset 0 0 0 1.5px rgba(27,79,168,.25); }
+  .mp-rank { width: 24px; height: 24px; border-radius: 50%; background: var(--blue); color: #fff; font-size: 12px; font-weight: 800; display: grid; place-items: center; flex-shrink: 0; }
+  .mp-rank.mp-dim { background: var(--border); color: var(--gray); }
+  .mp-name { font-size: 14.5px; font-weight: 800; color: var(--dark); display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .mp-name-dim { font-weight: 700; color: var(--gray); }
+  .mp-tag { font-size: 10px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; color: var(--blue); background: #fff; border: 1px solid rgba(27,79,168,.3); border-radius: 100px; padding: 2px 8px; }
+  .mp-meta { font-size: 12.5px; color: var(--dark); margin-top: 3px; }
+  .mp-meta.mp-dim { color: var(--gray-light); }
+  .mp-meta strong { color: var(--orange-dark); }
+  .mp-meta span { color: var(--gray-light); }
+  .mp-actions { display: flex; gap: 8px; margin-top: 10px; }
+  .mp-actions span { font-size: 11px; font-weight: 700; color: var(--blue); background: #fff; border: 1px solid var(--border); border-radius: 100px; padding: 4px 12px; }
+  .mp-caption { font-size: 12.5px; color: rgba(255,255,255,.5); line-height: 1.5; text-align: center; max-width: 360px; margin: 0 auto; }
+
+  /* ── STATS ── */
+  .stats-attr { text-align: center; font-size: 11.5px; color: rgba(255,255,255,.62); margin-top: 18px; }
+  .stats-attr a { color: #fff; text-decoration: underline; }
+
+  /* ── PROBLEM ── */
+  .lp-problem { background: var(--white); }
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; }
+  .two-col > div > p { font-size: 16px; line-height: 1.75; color: var(--gray); margin-top: 16px; }
+  .check-list { display: flex; flex-direction: column; gap: 12px; margin-top: 24px; }
+  .check-list li { display: flex; align-items: flex-start; gap: 12px; font-size: 15px; color: var(--dark); line-height: 1.5; }
+  .check-list li::before { content: ''; display: inline-flex; min-width: 20px; height: 20px; border-radius: 50%; background: var(--blue) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='10' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3'%3E%3Cpath d='M18 6 6 18M6 6l12 12'/%3E%3C/svg%3E") center no-repeat; margin-top: 2px; }
+  .lp-outcome { display: flex; flex-direction: column; gap: 12px; margin-top: 24px; }
+  .lp-outcome-item { display: flex; align-items: baseline; gap: 12px; padding: 14px 18px; background: var(--light); border: 1px solid var(--border); border-radius: var(--radius); }
+  .lp-outcome-n { font-size: 15px; font-weight: 800; color: var(--blue); white-space: nowrap; }
+  .lp-outcome-item span:last-child { font-size: 14px; color: var(--gray); }
+
+  /* ── AUDIT GRID ── */
+  .lp-audit { background: var(--light); }
+  .audit-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+  .audit-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 26px; transition: box-shadow .25s, transform .25s, border-color .25s; }
+  .audit-card:hover { box-shadow: var(--shadow-lg); transform: translateY(-4px); border-color: transparent; }
+  .audit-ic { font-size: 30px; margin-bottom: 12px; }
+  .audit-card h3 { font-size: 16.5px; font-weight: 800; color: var(--dark); margin-bottom: 8px; }
+  .audit-card p { font-size: 13.5px; line-height: 1.65; color: var(--gray); }
+  .audit-src { max-width: 720px; margin: 32px auto 0; text-align: center; font-size: 12.5px; font-style: italic; color: var(--gray); line-height: 1.6; }
+  .audit-src a { color: var(--blue); text-decoration: underline; }
+
+  /* ── PRICING ── */
+  .lp-pricing { background: var(--white); }
+  .pricing-box { display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: center; background: var(--light); border-radius: var(--radius-lg); padding: 48px; border: 1.5px solid var(--border); }
+  .pricing-box h2 { font-size: 52px; margin-bottom: 12px; }
+  .pb-per { font-size: 20px; font-weight: 600; color: var(--gray); }
+  .pb-founding { margin-top: 20px; font-size: 13px; color: var(--blue-dark); font-weight: 600; line-height: 1.5; }
+  .pricing-note-list { display: flex; flex-direction: column; gap: 14px; }
+  .pnl-item { display: flex; align-items: center; gap: 12px; font-size: 15px; color: var(--dark); font-weight: 500; }
+  .pnl-check { color: var(--blue); font-weight: 800; font-size: 16px; }
+
+  /* ── TRUST BAR ── */
+  .trust-bar { background: var(--white); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 16px 0; }
+  .trust-items { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 26px; }
+  .trust-item { font-size: 13px; font-weight: 600; color: var(--dark); display: inline-flex; align-items: center; gap: 6px; }
+  .trust-item::before { content: '✓'; color: var(--blue); font-weight: 800; }
+
+  /* ── FAQ ── */
+  .lp-faq { background: var(--light); }
+  .faq-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; align-items: start; max-width: 900px; margin: 0 auto; }
+  .faq-item { border: 1.5px solid var(--border); border-radius: var(--radius); overflow: hidden; background: var(--white); }
+  .faq-item summary { padding: 16px 18px; font-size: 15px; font-weight: 700; cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+  .faq-item summary::-webkit-details-marker { display: none; }
+  .faq-item summary::after { content: '+'; font-size: 20px; font-weight: 400; color: var(--blue); transition: transform .2s; flex-shrink: 0; }
+  .faq-item[open] summary::after { transform: rotate(45deg); }
+  .faq-item p { padding: 0 18px 16px; font-size: 14px; line-height: 1.65; color: var(--gray); margin: 0; }
+  .faq-item p a { color: var(--blue); text-decoration: underline; }
+
+  /* ── FINAL CTA ── */
+  .contact-split { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
+  .cta-list { display: flex; flex-direction: column; gap: 12px; }
+  .cta-list li { display: flex; align-items: flex-start; gap: 12px; font-size: 15px; color: rgba(255,255,255,.9); line-height: 1.5; }
+  .cta-list li svg { color: var(--orange); flex-shrink: 0; margin-top: 1px; }
+
+  /* ── REVEAL ── */
+  .reveal { opacity: 0; transform: translateY(24px); transition: opacity .55s cubic-bezier(.22,1,.36,1), transform .55s cubic-bezier(.22,1,.36,1); }
+  .reveal.visible { opacity: 1; transform: none; }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 1024px) {
+    .audit-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 900px) {
+    .lp-hero-grid { grid-template-columns: 1fr; gap: 44px; }
+    .two-col { grid-template-columns: 1fr; gap: 44px; }
+    .pricing-box { grid-template-columns: 1fr; gap: 32px; }
+    .faq-list { grid-template-columns: 1fr; }
+    .contact-split { grid-template-columns: 1fr; gap: 40px; }
+  }
+  @media (max-width: 600px) {
+    .audit-grid { grid-template-columns: 1fr; }
+    .lp-hero-visual { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+  }
+</style>
+
+<script>
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
